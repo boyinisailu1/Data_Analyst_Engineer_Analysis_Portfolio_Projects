@@ -1,0 +1,5 @@
+# Serve the portfolio page at the site root (Netlify equivalent of vercel.json).
+[[redirects]]
+  from = "/"
+  to = "/HTML/index.html"
+  status = 200
