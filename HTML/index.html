@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com 'unsafe-inline'; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self';">
+
+  <title>Sailu Boyini | Data Analyst Portfolio (SQL, Python, Power BI)</title>
+  <meta name="description" content="Data Analyst portfolio of Sailu Boyini featuring SQL, MySQL, Python, Pandas, ETL workflows, DAX KPI modeling, and Power BI dashboards across healthcare, agriculture, and sales datasets.">
+  <meta name="author" content="Sailu Boyini">
+  <meta name="robots" content="index, follow">
+  <!-- Update canonical & OG URLs to your live deployed URL -->
+  <link rel="canonical" href="https://boyinisailu1.github.io/">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sailu Boyini | Data Analyst Portfolio">
+  <meta property="og:description" content="Explore SQL, MySQL, Python, and Power BI case studies across 102,676+ agricultural, 5,000+ hospital, and 1,000+ sales records.">
+  <meta property="og:url" content="https://boyinisailu1.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sailu Boyini | Data Analyst Portfolio">
+  <meta name="twitter:description" content="SQL, Python, MySQL, ETL &amp; Power BI portfolio showcasing healthcare, agriculture, and sales analytics.">
+
+  <!-- Fonts with graceful system fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="../CSS/variables.css">
+  <link rel="stylesheet" href="../CSS/base.css">
+  <link rel="stylesheet" href="../CSS/layout.css">
+  <link rel="stylesheet" href="../CSS/components.css">
+  <link rel="stylesheet" href="../CSS/responsive.css">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sailu Boyini",
+    "jobTitle": "Data Analyst",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bengaluru",
+      "addressCountry": "IN"
+    },
+    "email": "mailto:boyinisayilu@gmail.com",
+    "url": "https://boyinisailu1.github.io/",
+    "sameAs": [
+      "https://www.linkedin.com/in/boyinisailu/",
+      "https://github.com/boyinisailu1"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "ACE Engineering College, Hyderabad"
+    },
+    "knowsAbout": [
+      "SQL",
+      "MySQL",
+      "Python",
+      "Pandas",
+      "Power BI",
+      "DAX",
+      "Power Query",
+      "ETL Pipelines",
+      "Data Cleaning",
+      "Microsoft Excel"
+    ]
+  }
+  </script>
+
+  <!-- Classic Deferred Scripts (strict execution order, file:// safe) -->
+  <script src="../JS/data.js" defer></script>
+  <script src="../JS/utils.js" defer></script>
+  <script src="../JS/theme.js" defer></script>
+  <script src="../JS/charts.js" defer></script>
+  <script src="../JS/modal.js" defer></script>
+  <script src="../JS/filters.js" defer></script>
+  <script src="../JS/render.js" defer></script>
+  <script src="../JS/main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Sticky Navigation -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand" aria-label="Sailu Boyini Home">
+        <span class="brand-mark" aria-hidden="true">SB</span>
+        <span class="brand-text">Sailu Boyini</span>
+      </a>
+
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#experience">Experience</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#credentials">Credentials</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a id="nav-resume-link" class="btn btn-sm btn-outline" href="#" download hidden>Resume</a>
+          <button
+            id="theme-toggle"
+            class="icon-btn"
+            type="button"
+            aria-label="Switch to dark theme"
+            aria-pressed="false"
+            title="Toggle light/dark theme"
+          >
+            <span id="theme-toggle-icon" aria-hidden="true"></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow" id="hero-location">Bengaluru, India</p>
+          <h1 id="hero-name" class="hero-title">Sailu Boyini</h1>
+          <p id="hero-headline" class="hero-subtitle">Data Analyst | SQL, Python, MySQL &amp; Power BI</p>
+          <p id="hero-desc" class="hero-description">
+            Turning raw healthcare, agricultural, and commercial datasets into clean ETL pipelines, SQL analysis, and executive Power BI dashboards.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a id="hero-resume-link" href="#" class="btn btn-secondary" download hidden>Download Resume</a>
+          </div>
+
+          <div class="hero-quick-links" aria-label="Quick profile links">
+            <a id="hero-github-link" class="chip-link" href="https://github.com/boyinisailu1" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a id="hero-linkedin-link" class="chip-link" href="https://www.linkedin.com/in/boyinisailu/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <button id="hero-copy-email" class="chip-link chip-button" type="button">Copy Email</button>
+          </div>
+        </div>
+
+        <aside class="hero-panel card" aria-label="Portfolio focus overview">
+          <p class="panel-label">Core Stack Focus</p>
+          <ul class="stack-summary-list">
+            <li><span class="mono-tag">SQL</span> MySQL, CTEs, Window Functions, Joins</li>
+            <li><span class="mono-tag">BI</span> Power BI, DAX KPIs, Power Query ETL</li>
+            <li><span class="mono-tag">PY</span> Python, Pandas, NumPy, Matplotlib, Seaborn</li>
+            <li><span class="mono-tag">XLS</span> Excel Pivot Tables, Lookups, Automation</li>
+          </ul>
+          <div class="panel-footer">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Data Analyst &amp; Analytics Engineering roles</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Impact Metrics Strip -->
+    <section id="metrics" class="metrics-section" aria-label="Verified portfolio scale metrics">
+      <div class="container">
+        <div id="metrics-grid" class="metrics-grid"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Profile</p>
+          <h2 class="section-title">About</h2>
+        </div>
+        <div class="card about-card">
+          <p id="about-text" class="about-text"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Capabilities</p>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-lead">Click highlighted tool tags to jump to matching portfolio projects.</p>
+        </div>
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Work History</p>
+          <h2 class="section-title">Experience</h2>
+        </div>
+        <div id="experience-list" class="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Case Studies</p>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-lead">Filter by tool, search keywords, or compare dataset scale across verified GitHub repositories.</p>
+        </div>
+
+        <!-- Dataset Scale Visual Panel -->
+        <div class="card chart-card" aria-label="Project dataset scale comparison">
+          <div class="chart-card-header">
+            <div>
+              <h3 class="chart-title">Dataset Scale Comparison</h3>
+              <p id="chart-scale-caption" class="chart-caption">Logarithmic scale (log10) shown so smaller datasets remain visible alongside 102,676 rows.</p>
+            </div>
+            <div id="scale-toggle-group" class="segmented-control" role="group" aria-label="Chart scale mode">
+              <button type="button" class="segmented-btn is-active" data-scale="log" aria-pressed="true">Log Scale</button>
+              <button type="button" class="segmented-btn" data-scale="linear" aria-pressed="false">Linear</button>
+            </div>
+          </div>
+          <div id="dataset-chart-container" class="chart-container"></div>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="projects-toolbar">
+          <div id="project-filters" class="filter-group" role="group" aria-label="Filter projects by tool"></div>
+
+          <div class="toolbar-inputs">
+            <div class="search-wrapper">
+              <label for="project-search" class="sr-only">Search projects</label>
+              <input
+                id="project-search"
+                class="form-input"
+                type="search"
+                placeholder="Search title, domain, or tool..."
+                autocomplete="off"
+              >
+            </div>
+
+            <div class="sort-wrapper">
+              <label for="project-sort" class="sr-only">Sort projects</label>
+              <select id="project-sort" class="form-select">
+                <option value="default">Sort: Featured</option>
+                <option value="records-desc">Dataset Size: High to Low</option>
+                <option value="records-asc">Dataset Size: Low to High</option>
+                <option value="title-asc">Title: A–Z</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <p id="project-results-count" class="results-count" aria-live="polite"></p>
+        <div id="projects-grid" class="projects-grid"></div>
+
+        <div id="projects-empty" class="empty-state card" hidden>
+          <h3>No matching projects found</h3>
+          <p>Try clearing your search term or selecting a different tool filter.</p>
+          <button id="reset-filters-btn" class="btn btn-sm btn-secondary" type="button">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Education -->
+    <section id="credentials" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Background</p>
+          <h2 class="section-title">Certifications &amp; Education</h2>
+        </div>
+
+        <div class="credentials-block">
+          <h3 class="subsection-title">Certifications</h3>
+          <div id="certifications-grid" class="cert-grid"></div>
+        </div>
+
+        <div class="credentials-block">
+          <h3 class="subsection-title">Education</h3>
+          <div id="education-list" class="education-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Get In Touch</p>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-lead">Reach out for Data Analyst, Junior BI Analyst, or Analytics Engineering opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-info-card">
+            <h3 class="card-heading">Direct Details</h3>
+            <div id="contact-links" class="contact-list"></div>
+          </div>
+
+          <div class="card contact-form-card">
+            <h3 class="card-heading">Compose an Email</h3>
+            <p class="form-note">This static site prepares a message in your default email app—no data is sent to a third-party server.</p>
+            <form id="contact-form" novalidate>
+              <div class="form-field">
+                <label for="contact-name">Your Name</label>
+                <input id="contact-name" class="form-input" name="name" type="text" required placeholder="Alex Sharma">
+              </div>
+              <div class="form-field">
+                <label for="contact-email">Your Email</label>
+                <input id="contact-email" class="form-input" name="email" type="email" required placeholder="alex@company.com">
+              </div>
+              <div class="form-field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" class="form-textarea" name="message" rows="4" required placeholder="Hi Sailu, I'd like to discuss a Data Analyst role..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Open in Email Client</button>
+              <p id="contact-form-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p class="footer-copy">&copy; <span id="footer-year">2026</span> <span id="footer-name">Sailu Boyini</span>. Built with semantic HTML, CSS, and vanilla JavaScript.</p>
+      <a href="#hero" class="footer-top-link">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div id="case-study-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div id="modal-backdrop" class="modal-backdrop"></div>
+    <div class="modal-dialog card" role="document">
+      <div class="modal-header">
+        <div>
+          <p id="modal-domain" class="eyebrow modal-domain"></p>
+          <h2 id="modal-title" class="modal-title"></h2>
+          <p id="modal-meta" class="modal-meta"></p>
+        </div>
+        <button id="modal-close-btn" class="icon-btn" type="button" aria-label="Close case study modal">&times;</button>
+      </div>
+
+      <div id="modal-tablist" class="modal-tabs" role="tablist" aria-label="Case study sections">
+        <button id="modal-tab-overview" class="modal-tab is-active" type="button" role="tab" aria-selected="true" aria-controls="modal-panel-overview">Overview</button>
+        <button id="modal-tab-methodology" class="modal-tab" type="button" role="tab" aria-selected="false" aria-controls="modal-panel-methodology" tabindex="-1">Methodology &amp; KPIs</button>
+        <button id="modal-tab-assets" class="modal-tab" type="button" role="tab" aria-selected="false" aria-controls="modal-panel-assets" tabindex="-1">Visuals / Code</button>
+      </div>
+
+      <div class="modal-body">
+        <section id="modal-panel-overview" class="modal-panel" role="tabpanel" aria-labelledby="modal-tab-overview"></section>
+        <section id="modal-panel-methodology" class="modal-panel" role="tabpanel" aria-labelledby="modal-tab-methodology" hidden></section>
+        <section id="modal-panel-assets" class="modal-panel" role="tabpanel" aria-labelledby="modal-tab-assets" hidden></section>
+      </div>
+
+      <div class="modal-footer">
+        <a id="modal-github-link" class="btn btn-primary" href="https://github.com/boyinisailu1" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+        <button id="modal-footer-close" class="btn btn-secondary" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Region -->
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
